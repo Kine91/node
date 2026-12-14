@@ -1,0 +1,14 @@
+{
+  "name": "next-web",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/next-web/src",
+  "projectType": "application",
+  "tags": [],
+  "targets": {
+    "serve": {
+      "options": {
+        "args": ["--port=3000"]
+      }
+    }
+  }
+}
